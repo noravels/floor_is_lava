@@ -1,0 +1,51 @@
+/Users/defne/Documents/ChatGPT/floor_is_lava/src/.embuild/espressif/python_env/idf5.5_py3.11_env/bin/python3 -m esptool --chip esp32s3 elf2image --flash_mode dio --flash_freq 80m --flash_size 2MB -o /var/folders/h1/l874b5pd2njdlsrcfk9vzm240000gp/T/tmpvr8r3rxt/app.bin /var/folders/h1/l874b5pd2njdlsrcfk9vzm240000gp/T/tmpvr8r3rxt/firmware
+esptool.py v4.14.0
+Creating esp32s3 image...
+Merged 2 ELF sections
+Successfully created esp32s3 image.
+/Users/defne/Documents/ChatGPT/floor_is_lava/src/.embuild/espressif/python_env/idf5.5_py3.11_env/bin/python3 /Users/defne/Documents/ChatGPT/floor_is_lava/src/.embuild/espressif/esp-idf/v5.5.5/components/partition_table/gen_esp32part.py /Users/defne/Documents/ChatGPT/floor_is_lava/src/tools/mesh002-emu.csv /var/folders/h1/l874b5pd2njdlsrcfk9vzm240000gp/T/tmpvr8r3rxt/expanded.bin
+Parsing CSV input...
+Verifying table...
+/Users/defne/Documents/ChatGPT/floor_is_lava/src/.embuild/espressif/python_env/idf5.5_py3.11_env/bin/python3 /Users/defne/Documents/ChatGPT/floor_is_lava/src/.embuild/espressif/esp-idf/v5.5.5/components/partition_table/gen_esp32part.py /var/folders/h1/l874b5pd2njdlsrcfk9vzm240000gp/T/tmpvr8r3rxt/partition-table.bin /var/folders/h1/l874b5pd2njdlsrcfk9vzm240000gp/T/tmpvr8r3rxt/original.csv
+Parsing binary partition input...
+Verifying table...
+original.bin app=1097360 factory=1048576
+/Users/defne/Documents/ChatGPT/floor_is_lava/src/.embuild/espressif/python_env/idf5.5_py3.11_env/bin/python3 -m esptool --chip esp32s3 merge_bin -o /var/folders/h1/l874b5pd2njdlsrcfk9vzm240000gp/T/tmpvr8r3rxt/original.bin --flash_mode dio --flash_freq 80m --flash_size 2MB 0 /var/folders/h1/l874b5pd2njdlsrcfk9vzm240000gp/T/tmpvr8r3rxt/bootloader.bin 0x8000 /var/folders/h1/l874b5pd2njdlsrcfk9vzm240000gp/T/tmpvr8r3rxt/partition-table.bin 0x10000 /var/folders/h1/l874b5pd2njdlsrcfk9vzm240000gp/T/tmpvr8r3rxt/app.bin
+esptool.py v4.14.0
+SHA digest in image updated
+Wrote 0x11be90 bytes to file /var/folders/h1/l874b5pd2njdlsrcfk9vzm240000gp/T/tmpvr8r3rxt/original.bin, ready to flash to offset 0x0
+/Users/defne/.local/opt/esp-emu-1.5.0/esp-emu-1.5.0-aarch64-apple-darwin/esp-emu --chip esp32s3 --firmware /var/folders/h1/l874b5pd2njdlsrcfk9vzm240000gp/T/tmpvr8r3rxt/original.bin --timeout 30s --exit-on '1097360 doesn'"'"'t fit in partition length 1048576'
+original.log exit=0 marker=1097360 doesn't fit in partition length 1048576
+/Users/defne/Documents/ChatGPT/floor_is_lava/src/.embuild/espressif/python_env/idf5.5_py3.11_env/bin/python3 /Users/defne/Documents/ChatGPT/floor_is_lava/src/.embuild/espressif/esp-idf/v5.5.5/components/partition_table/gen_esp32part.py /var/folders/h1/l874b5pd2njdlsrcfk9vzm240000gp/T/tmpvr8r3rxt/expanded.bin /var/folders/h1/l874b5pd2njdlsrcfk9vzm240000gp/T/tmpvr8r3rxt/emu.csv
+Parsing binary partition input...
+Verifying table...
+emu.bin app=1097360 factory=2031616
+/Users/defne/Documents/ChatGPT/floor_is_lava/src/.embuild/espressif/python_env/idf5.5_py3.11_env/bin/python3 -m esptool --chip esp32s3 merge_bin -o /var/folders/h1/l874b5pd2njdlsrcfk9vzm240000gp/T/tmpvr8r3rxt/emu.bin --flash_mode dio --flash_freq 80m --flash_size 2MB 0 /var/folders/h1/l874b5pd2njdlsrcfk9vzm240000gp/T/tmpvr8r3rxt/bootloader.bin 0x8000 /var/folders/h1/l874b5pd2njdlsrcfk9vzm240000gp/T/tmpvr8r3rxt/expanded.bin 0x10000 /var/folders/h1/l874b5pd2njdlsrcfk9vzm240000gp/T/tmpvr8r3rxt/app.bin
+esptool.py v4.14.0
+SHA digest in image updated
+Wrote 0x11be90 bytes to file /var/folders/h1/l874b5pd2njdlsrcfk9vzm240000gp/T/tmpvr8r3rxt/emu.bin, ready to flash to offset 0x0
+/Users/defne/.local/opt/esp-emu-1.5.0/esp-emu-1.5.0-aarch64-apple-darwin/esp-emu --chip esp32s3 --firmware /var/folders/h1/l874b5pd2njdlsrcfk9vzm240000gp/T/tmpvr8r3rxt/emu.bin --timeout 30s --exit-on 'Returned from app_main()'
+emu.log exit=0 marker=Returned from app_main()
+../Users/defne/Documents/ChatGPT/floor_is_lava/src/.embuild/espressif/python_env/idf5.5_py3.11_env/bin/python3 -m esptool --chip esp32s3 elf2image --flash_mode dio --flash_freq 80m --flash_size 2MB -o /Users/defne/Documents/ChatGPT/floor_is_lava/src/target/mesh002/esp-emu/002/app.bin /Users/defne/Documents/ChatGPT/floor_is_lava/src/target/xtensa-esp32s3-espidf/debug/firmware
+esptool.py v4.14.0
+Creating esp32s3 image...
+Merged 2 ELF sections
+Successfully created esp32s3 image.
+/Users/defne/Documents/ChatGPT/floor_is_lava/src/.embuild/espressif/python_env/idf5.5_py3.11_env/bin/python3 /Users/defne/Documents/ChatGPT/floor_is_lava/src/.embuild/espressif/esp-idf/v5.5.5/components/partition_table/gen_esp32part.py /Users/defne/Documents/ChatGPT/floor_is_lava/src/tools/mesh002-emu.csv /Users/defne/Documents/ChatGPT/floor_is_lava/src/target/mesh002/esp-emu/002/expanded.bin
+Parsing CSV input...
+Verifying table...
+/Users/defne/Documents/ChatGPT/floor_is_lava/src/.embuild/espressif/python_env/idf5.5_py3.11_env/bin/python3 /Users/defne/Documents/ChatGPT/floor_is_lava/src/.embuild/espressif/esp-idf/v5.5.5/components/partition_table/gen_esp32part.py /Users/defne/Documents/ChatGPT/floor_is_lava/src/target/mesh002/esp-emu/002/expanded.bin /Users/defne/Documents/ChatGPT/floor_is_lava/src/target/mesh002/esp-emu/002/emu.csv
+Parsing binary partition input...
+Verifying table...
+emu.bin app=1136064 factory=2031616
+/Users/defne/Documents/ChatGPT/floor_is_lava/src/.embuild/espressif/python_env/idf5.5_py3.11_env/bin/python3 -m esptool --chip esp32s3 merge_bin -o /Users/defne/Documents/ChatGPT/floor_is_lava/src/target/mesh002/esp-emu/002/emu.bin --flash_mode dio --flash_freq 80m --flash_size 2MB 0 /Users/defne/Documents/ChatGPT/floor_is_lava/src/target/mesh002/esp-emu/002/bootloader.bin 0x8000 /Users/defne/Documents/ChatGPT/floor_is_lava/src/target/mesh002/esp-emu/002/expanded.bin 0x10000 /Users/defne/Documents/ChatGPT/floor_is_lava/src/target/mesh002/esp-emu/002/app.bin
+esptool.py v4.14.0
+SHA digest in image updated
+Wrote 0x1255c0 bytes to file /Users/defne/Documents/ChatGPT/floor_is_lava/src/target/mesh002/esp-emu/002/emu.bin, ready to flash to offset 0x0
+/Users/defne/.local/opt/esp-emu-1.5.0/esp-emu-1.5.0-aarch64-apple-darwin/esp-emu --chip esp32s3 --firmware /Users/defne/Documents/ChatGPT/floor_is_lava/src/target/mesh002/esp-emu/002/emu.bin --timeout 30s --exit-on MESH002_START
+boot.log exit=0 marker=MESH002_START
+......
+----------------------------------------------------------------------
+Ran 8 tests in 1.663s
+
+OK

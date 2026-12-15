@@ -1,0 +1,15 @@
+s.sE..
+======================================================================
+ERROR: test_timeout (test_mesh002.BootTests.test_timeout)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/defne/Documents/ChatGPT/floor_is_lava/src/tools/test_mesh002.py", line 29, in test_timeout
+    mesh002.check_boot(b"rst:0x1\nCalling app_main()\n", "MESH002_START")
+  File "/Users/defne/Documents/ChatGPT/floor_is_lava/src/tools/mesh002.py", line 49, in check_boot
+    raise RuntimeError(f"{marker} görülmedi")
+RuntimeError: MESH002_START görülmedi
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.000s
+
+FAILED (errors=1, skipped=2)

@@ -1,0 +1,13 @@
+sFs..
+======================================================================
+FAIL: test_reset_before_start (test_mesh002.BootTests.test_reset_before_start)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/defne/Documents/ChatGPT/floor_is_lava/src/tools/test_mesh002.py", line 24, in test_reset_before_start
+    with self.assertRaisesRegex(RuntimeError, "reset"):
+AssertionError: RuntimeError not raised
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.001s
+
+FAILED (failures=1, skipped=2)

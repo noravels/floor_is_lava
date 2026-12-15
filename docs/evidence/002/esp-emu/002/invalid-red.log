@@ -1,0 +1,41 @@
+.EEE
+======================================================================
+ERROR: test_uart_invalid (test_mesh002.BootTests.test_uart_invalid) (setting='A root')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/defne/Documents/ChatGPT/floor_is_lava/src/tools/test_mesh002.py", line 52, in test_uart_invalid
+    self.check_uart(setting, "MESH002_INVALID")
+  File "/Users/defne/Documents/ChatGPT/floor_is_lava/src/tools/test_mesh002.py", line 45, in check_uart
+    mesh002.check_boot(result.stdout, marker)
+  File "/Users/defne/Documents/ChatGPT/floor_is_lava/src/tools/mesh002.py", line 49, in check_boot
+    raise TimeoutError(f"Süre aşımı, {marker} görülmedi")
+TimeoutError: Süre aşımı, MESH002_INVALID görülmedi
+
+======================================================================
+ERROR: test_uart_invalid (test_mesh002.BootTests.test_uart_invalid) (setting='C auto')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/defne/Documents/ChatGPT/floor_is_lava/src/tools/test_mesh002.py", line 52, in test_uart_invalid
+    self.check_uart(setting, "MESH002_INVALID")
+  File "/Users/defne/Documents/ChatGPT/floor_is_lava/src/tools/test_mesh002.py", line 45, in check_uart
+    mesh002.check_boot(result.stdout, marker)
+  File "/Users/defne/Documents/ChatGPT/floor_is_lava/src/tools/mesh002.py", line 49, in check_boot
+    raise TimeoutError(f"Süre aşımı, {marker} görülmedi")
+TimeoutError: Süre aşımı, MESH002_INVALID görülmedi
+
+======================================================================
+ERROR: test_uart_invalid (test_mesh002.BootTests.test_uart_invalid) (setting='C node DO_NOT_ECHO')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/defne/Documents/ChatGPT/floor_is_lava/src/tools/test_mesh002.py", line 52, in test_uart_invalid
+    self.check_uart(setting, "MESH002_INVALID")
+  File "/Users/defne/Documents/ChatGPT/floor_is_lava/src/tools/test_mesh002.py", line 45, in check_uart
+    mesh002.check_boot(result.stdout, marker)
+  File "/Users/defne/Documents/ChatGPT/floor_is_lava/src/tools/mesh002.py", line 49, in check_boot
+    raise TimeoutError(f"Süre aşımı, {marker} görülmedi")
+TimeoutError: Süre aşımı, MESH002_INVALID görülmedi
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.921s
+
+FAILED (errors=3)

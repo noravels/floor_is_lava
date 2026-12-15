@@ -1,0 +1,4 @@
+[workspace]
+resolver = "2"
+members = ["crates/domain", "firmware"]
+default-members = ["crates/domain"]

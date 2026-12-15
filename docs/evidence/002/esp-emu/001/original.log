@@ -1,0 +1,43 @@
+
+    ╻ ╻ ╻ ╻
+   ┏┻━┻━┻━┻┓    ┏━╸┏━┓┏━┓   ┏━╸┏┳┓╻ ╻
+  ━┫       ┣━   ┣╸ ┗━┓┣━┛╺━╸┣╸ ┃┃┃┃ ┃
+  ━┫ ESP32 ┣━   ┗━╸┗━┛╹     ┗━╸╹ ╹┗━┛
+  ━┫       ┣━
+   ┗┳━┳━┳━┳┛    ESP32 series emulator · v1.5.0
+    ╹ ╹ ╹ ╹     https://github.com/espressif/esp-emulator
+
+[WARN  cli::run] the emulator's network defaults to 192.168.4.0/24, the subnet ESP-IDF gives a firmware's own soft AP; a future release changes the default to 10.0.2.0/24. Add net=192.168.4.0/24 to --net to keep it, or net=10.0.2.0/24 to switch now
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x1 (POWERON),boot:0x8 (SPI_FAST_FLASH_BOOT)
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x14f0
+load:0x403c8700,len:0xd24
+load:0x403cb700,len:0x2eec
+entry 0x403c8924
+I (3) boot: ESP-IDF v5.5.5 2nd stage bootloader
+I (3) boot: compile time Dec 15 2026 15:11:45
+I (3) boot: Multicore bootloader
+I (3) boot: chip revision: v0.0
+I (3) boot: efuse block revision: v1.0
+I (4) boot.esp32s3: Boot SPI Speed : 80MHz
+I (4) boot.esp32s3: SPI Mode       : SLOW READ
+I (4) boot.esp32s3: SPI Flash Size : 2MB
+I (4) boot: Enabling RNG early entropy source...
+I (4) boot: Partition Table:
+I (4) boot: ## Label            Usage          Type ST Offset   Length
+I (4) boot:  0 nvs              WiFi data        01 02 00009000 00006000
+I (4) boot:  1 phy_init         RF data          01 01 0000f000 00001000
+I (4) boot:  2 factory          factory app      00 00 00010000 00100000
+I (4) boot: End of partition table
+I (4) esp_image: segment 0: paddr=00010020 vaddr=3c0e0020 size=26444h (156740) map
+I (15) esp_image: segment 1: paddr=0003646c vaddr=3fc92600 size=03510h ( 13584) load
+I (17) esp_image: segment 2: paddr=00039984 vaddr=40374000 size=06694h ( 26260) load
+I (19) esp_image: segment 3: paddr=00040020 vaddr=42000020 size=d3f04h (868100) map
+I (77) esp_image: segment 4: paddr=00113f2c vaddr=4037a694 size=07f0ch ( 32524) load
+I (80) esp_image: segment 5: paddr=0011be40 vaddr=50000000 size=00020h (    32) load
+E (81) esp_image: Image length 1097360 doesn't fit in partition length 1048576
+E (81) boot: Factory app partition is not bootable
+E (81) boot: No bootable app partitions in the partition table

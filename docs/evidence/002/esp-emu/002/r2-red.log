@@ -1,0 +1,53 @@
+EEEE
+======================================================================
+ERROR: test_uart_config (test_mesh002.BootTests.test_uart_config) (setting='A auto')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/defne/Documents/ChatGPT/floor_is_lava/src/tools/test_mesh002.py", line 36, in test_uart_config
+    self.check_uart(setting, "MESH002_CONFIG " + setting)
+  File "/Users/defne/Documents/ChatGPT/floor_is_lava/src/tools/test_mesh002.py", line 46, in check_uart
+    mesh002.check_boot(result.stdout, marker)
+  File "/Users/defne/Documents/ChatGPT/floor_is_lava/src/tools/mesh002.py", line 49, in check_boot
+    raise TimeoutError(f"Süre aşımı, {marker} görülmedi")
+TimeoutError: Süre aşımı, MESH002_CONFIG A auto görülmedi
+
+======================================================================
+ERROR: test_uart_config (test_mesh002.BootTests.test_uart_config) (setting='B auto')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/defne/Documents/ChatGPT/floor_is_lava/src/tools/test_mesh002.py", line 36, in test_uart_config
+    self.check_uart(setting, "MESH002_CONFIG " + setting)
+  File "/Users/defne/Documents/ChatGPT/floor_is_lava/src/tools/test_mesh002.py", line 46, in check_uart
+    mesh002.check_boot(result.stdout, marker)
+  File "/Users/defne/Documents/ChatGPT/floor_is_lava/src/tools/mesh002.py", line 49, in check_boot
+    raise TimeoutError(f"Süre aşımı, {marker} görülmedi")
+TimeoutError: Süre aşımı, MESH002_CONFIG B auto görülmedi
+
+======================================================================
+ERROR: test_uart_config (test_mesh002.BootTests.test_uart_config) (setting='C root')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/defne/Documents/ChatGPT/floor_is_lava/src/tools/test_mesh002.py", line 36, in test_uart_config
+    self.check_uart(setting, "MESH002_CONFIG " + setting)
+  File "/Users/defne/Documents/ChatGPT/floor_is_lava/src/tools/test_mesh002.py", line 46, in check_uart
+    mesh002.check_boot(result.stdout, marker)
+  File "/Users/defne/Documents/ChatGPT/floor_is_lava/src/tools/mesh002.py", line 49, in check_boot
+    raise TimeoutError(f"Süre aşımı, {marker} görülmedi")
+TimeoutError: Süre aşımı, MESH002_CONFIG C root görülmedi
+
+======================================================================
+ERROR: test_uart_config (test_mesh002.BootTests.test_uart_config) (setting='C node')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/defne/Documents/ChatGPT/floor_is_lava/src/tools/test_mesh002.py", line 36, in test_uart_config
+    self.check_uart(setting, "MESH002_CONFIG " + setting)
+  File "/Users/defne/Documents/ChatGPT/floor_is_lava/src/tools/test_mesh002.py", line 46, in check_uart
+    mesh002.check_boot(result.stdout, marker)
+  File "/Users/defne/Documents/ChatGPT/floor_is_lava/src/tools/mesh002.py", line 49, in check_boot
+    raise TimeoutError(f"Süre aşımı, {marker} görülmedi")
+TimeoutError: Süre aşımı, MESH002_CONFIG C node görülmedi
+
+----------------------------------------------------------------------
+Ran 1 test in 20.183s
+
+FAILED (errors=4)
