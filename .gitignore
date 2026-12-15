@@ -1,0 +1,19 @@
+# Ayrı lisanslı referans deposu ve yerel çalışma kayıtları
+/pixel-games/
+/.superpowers/
+
+# macOS, Python ve yerel ortam ayarları
+.DS_Store
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+!.env.example
+!.env.*.example
+
+# Bağımsız Arduino deneyinin derleme çıktıları
+/sensor_deneyi/**/build/
+/sensor_deneyi/**/*.ino.bin
+/sensor_deneyi/**/*.ino.hex
+/sensor_deneyi/**/*.ino.elf

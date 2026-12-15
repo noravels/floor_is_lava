@@ -4,5 +4,3 @@
 /sdkconfig.old
 /firmware/sdkconfig
 /firmware/sdkconfig.old
-
-/tools/__pycache__/
